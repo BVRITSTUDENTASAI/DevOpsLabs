@@ -1,0 +1,90 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registration</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: pink;
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            width: 380px;
+            background: white;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px gray;
+            text-align: center;
+        }
+
+        h2 {
+            color: #e91e63;
+            margin-bottom: 25px;
+        }
+
+        input {
+            width: 100%;
+            height: 45px;
+            padding: 10px;
+            margin: 8px 0;
+            border: 1px solid #aaa;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+
+        input:focus {
+            border: 2px solid #e91e63;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            height: 45px;
+            margin-top: 15px;
+            background: #e91e63;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #c2185b;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Event Registration</h2>
+
+    <form action="/register" method="POST">
+
+        <input type="text" name="name" placeholder="Enter Name">
+
+        <input type="text" name="email" placeholder="Enter Email">
+
+        <input type="text" name="event" placeholder="Event Name">
+
+        <button type="submit">Register</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
